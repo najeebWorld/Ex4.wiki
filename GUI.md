@@ -2,6 +2,9 @@
 you can see that in the top right corner there  is a stop button- in the clip it is blury but when you run the GUI it isnt.
 <br>also on the top of the screen theer us count down to the time left to the game.
 <br>there is a counter for the score and a counter if the moves.
+<br>the crown circle in the agent and the turquizoe and purple circles are the pokemons.
+<br> the object of the game us to ave the Agent/s collect as many pokemons as possible and get the higest score. 
+
 
 ##### case 0
 ![gif](https://github.com/najeebWorld/Ex4/blob/master/final_61d9c9f90cab430105a290c5_594828.gif)
